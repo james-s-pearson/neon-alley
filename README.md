@@ -48,9 +48,8 @@ wallpapers drawn for this theme: Neon skyline (a rainy city at night),
 Rain alley (neon signs down a wet alley), Sodium street (a road under
 orange street lamps), Rail line (an elevated train in green neon),
 Harbor (cranes over ice-blue water) or Tunnel (a road tunnel of red
-brake lights). You can dim it, turn it off, or use your own image
-(paste `url("https://…")`). A web link is loaded by Obsidian when you
-choose it; the theme itself loads nothing from the internet.
+brake lights). You can dim it, turn it off, or
+[use your own image](#use-your-own-wallpaper).
 
 Turn on Obsidian's **Translucent window** setting (Settings → Appearance)
 and the panes become see-through, with the wallpaper blurred behind your
@@ -72,6 +71,8 @@ change any of these, with a separate value for dark and light mode:
   tags
 - code colors (the Treelights plugin's "Follow Obsidian theme" option
   uses them too)
+- graph view colors (notes, tags, attachments, links and the focused
+  note)
 - each callout type and the Retro frames
 - text and background shades (advanced)
 
@@ -82,6 +83,34 @@ readable.
 Other options: the body font for headings, normal-case headings instead
 of small capitals, glow strength (0 turns the glow off) and sharp or
 rounded corners.
+
+### Use your own wallpaper
+
+A theme cannot open a file picker or read files in your vault, so your
+image has to be pasted into the settings as text. On a Mac:
+
+1. Open Terminal and run this, with your image's path in place of
+   `~/Pictures/city.png`. It makes a JPG copy 1920 pixels along its longer
+   side, turns it into text and puts the text on your clipboard. Your
+   original is not changed.
+
+   ```sh
+   sips -Z 1920 -s format jpeg -s formatOptions 60 ~/Pictures/city.png --out /tmp/na-wallpaper.jpg &&
+     printf 'url("data:image/jpeg;base64,%s")' "$(base64 < /tmp/na-wallpaper.jpg | tr -d '\n')" | pbcopy
+   ```
+
+2. In the theme's options, open **Backdrop and wallpaper** and set
+   **Wallpaper** to **Custom**.
+3. Paste into **Custom wallpaper**.
+
+On Windows or Linux, any tool that turns an image into Base64 text works.
+The finished text looks like `url("data:image/jpeg;base64,…")`.
+
+The whole image is stored in the settings plugin's data file, which syncs
+with your vault, so keep it small: a few hundred kilobytes is plenty,
+because the wallpaper sits behind the panes. A web link such as
+`url("https://…")` also works, but then Obsidian loads the image from the
+internet. The theme itself loads nothing from the internet.
 
 ## Features
 
@@ -118,6 +147,10 @@ relying on color alone:
 
 Project status tags get their own colors: `#todo`, `#in-progress`,
 `#blocked`, `#risk`, `#decision` and `#done`.
+
+In a note's properties, these colors appear only with the Colored Tags
+plugin installed, because Obsidian does not tell themes which tag is
+which there. Without it, tags in properties use the default tag color.
 
 ### Mission-status tasks
 

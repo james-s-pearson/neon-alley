@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.1.1 (December 28, 2026)
+
+- Fixed: in Style Manager, section headings such as "Look" and "Colors"
+  stuck one row too low while scrolling, leaving an empty band.
+- New Graph view colors: notes, tags, attachments, notes that do not
+  exist yet, the focused note and lines. An empty color keeps the
+  palette's own.
+- Custom wallpaper: the README explains how to use your own PNG or JPG,
+  and the setting's description points to it.
+- Removed the "Control flow" code color, which had no effect: Obsidian
+  does not mark those words separately while you edit.
+- Tag colors no longer use `!important`, and the task symbols no longer
+  use CSS masks. Both look the same as before.
+
 ## 1.1.0 (November 13, 2026)
 
 - New Colors settings (Style Settings or Style Manager): the accent (or

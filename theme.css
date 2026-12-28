@@ -6,7 +6,7 @@ settings:
         id: na-h-look
         title: Look
         type: heading
-        level: 2
+        level: 1
         collapsed: false
     -
         id: na-palette
@@ -93,14 +93,14 @@ settings:
         title: "Colors"
         description: "Optional. Each color has a dark and a light value. An empty color (its default shows as #) keeps the palette's own. Neon Alley's contrast check covers the built-in palettes only, so the readability of custom colors is up to you: bright colors on dark backgrounds read best."
         type: heading
-        level: 2
+        level: 1
         collapsed: true
     -
         id: na-h-accent
         title: "Accent"
         description: "Buttons, the active tab, selections, checkboxes and highlights."
         type: heading
-        level: 3
+        level: 2
         collapsed: true
     -
         id: na-obsidian-accent
@@ -114,7 +114,7 @@ settings:
         title: "Neon colors"
         description: "Most of the theme is built from these six, so changing one changes every place that uses it. Some palettes use a slot differently (Sodium Rain's green is teal, for example)."
         type: heading
-        level: 3
+        level: 2
         collapsed: true
     - {id: na-red, title: "Red", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-orange, title: "Orange", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
@@ -126,7 +126,7 @@ settings:
         id: na-h-emphasis
         title: "Text emphasis"
         type: heading
-        level: 3
+        level: 2
         collapsed: true
     - {id: na-bold, title: "Bold", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-italic, title: "Italic", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
@@ -135,7 +135,7 @@ settings:
         id: na-h-heading-colors
         title: "Headings"
         type: heading
-        level: 3
+        level: 2
         collapsed: true
     - {id: na-h1, title: "Heading 1", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-h2, title: "Heading 2", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
@@ -147,7 +147,7 @@ settings:
         id: na-h-links
         title: "Links"
         type: heading
-        level: 3
+        level: 2
         collapsed: true
     -
         id: na-link
@@ -163,7 +163,7 @@ settings:
         title: "Tags"
         description: "The default tag color and the severity tags. Project status tags (#todo, #in-progress, #blocked, #risk, #decision, #done) follow the neon colors. If the Colored Tags plugin is on, it colors ordinary tags itself; the severity and status tags keep these colors."
         type: heading
-        level: 3
+        level: 2
         collapsed: true
     - {id: na-tag, title: "Default tag", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-tag-critical, title: "#critical", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
@@ -176,13 +176,12 @@ settings:
         title: "Code"
         description: "Code block colors (Tokyo Night by default). The Treelights plugin's Follow Obsidian theme option uses them too."
         type: heading
-        level: 3
+        level: 2
         collapsed: true
     - {id: na-code-bg, title: "Background", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-code-fg, title: "Text", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-code-comment, title: "Comments", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-code-keyword, title: "Keywords (const, class, return)", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
-    - {id: na-code-control, title: "Control flow (def, function, if, for)", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-code-import, title: "Imports and decorators", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-code-function, title: "Functions", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-code-type, title: "Types and built-ins", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
@@ -200,7 +199,7 @@ settings:
         title: "Callouts"
         description: "Each callout type's color. Built-in groups first, then Neon Alley's security and project callouts."
         type: heading
-        level: 3
+        level: 2
         collapsed: true
     - {id: na-co-note, title: "Note, default, example", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-co-info, title: "Info, abstract, summary, tldr", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
@@ -220,11 +219,24 @@ settings:
     - {id: na-co-blocker, title: "Blocker", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-co-action, title: "Action", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     -
+        id: na-h-graph
+        title: "Graph view"
+        description: "Groups you set up in the graph's own settings take priority over these."
+        type: heading
+        level: 2
+        collapsed: true
+    - {id: na-graph-node, title: "Notes", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
+    - {id: na-graph-tag, title: "Tags", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
+    - {id: na-graph-attachment, title: "Attachments", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
+    - {id: na-graph-unresolved, title: "Notes that do not exist yet", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
+    - {id: na-graph-focused, title: "Focused note", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
+    - {id: na-graph-line, title: "Lines (drawn see-through)", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
+    -
         id: na-h-frames
         title: "Retro frames"
         description: "The neon frames in the Retro structure."
         type: heading
-        level: 3
+        level: 2
         collapsed: true
     - {id: na-frame-head, title: "Header frames", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-frame-body, title: "Content frames", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
@@ -233,7 +245,7 @@ settings:
         title: "Text shades"
         description: "Advanced. Normal, muted and faint text."
         type: heading
-        level: 3
+        level: 2
         collapsed: true
     - {id: na-text, title: "Normal text", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-muted, title: "Muted text", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
@@ -243,7 +255,7 @@ settings:
         title: "Background shades"
         description: "Advanced: the easiest way to make text hard to read, so check your text shades against them."
         type: heading
-        level: 3
+        level: 2
         collapsed: true
     - {id: na-frame, title: "Window frame, title bar and status bar", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
     - {id: na-side, title: "Sidebars", type: variable-themed-color, format: hex, opacity: false, default-light: "#", default-dark: "#"}
@@ -254,7 +266,7 @@ settings:
         id: na-h-backdrop
         title: Backdrop and wallpaper
         type: heading
-        level: 2
+        level: 1
         collapsed: true
     -
         id: na-wallpaper-choice
@@ -291,7 +303,7 @@ settings:
     -
         id: na-wallpaper-custom
         title: Custom wallpaper
-        description: 'With Wallpaper set to Custom. Paste an image in CSS form, for example url("data:image/png;base64,...") for an embedded image. If you paste a web link instead, Obsidian loads it when you choose it; the theme itself loads nothing from the internet.'
+        description: 'Set Wallpaper to Custom first. A theme cannot open a file, so your PNG or JPG has to be pasted here as text. The README on the theme page has a one-step Mac command that makes it: see "Use your own wallpaper". If you paste a web link in CSS form instead, Obsidian loads it from the internet.'
         type: variable-text
         default: none
     -
@@ -307,7 +319,7 @@ settings:
         id: na-h-see-through
         title: "See-through panes follow Obsidian's Translucent window setting (Settings → Appearance)."
         type: heading
-        level: 3
+        level: 2
         collapsed: false
     -
         id: na-pane-opacity
@@ -332,7 +344,7 @@ settings:
         id: na-h-fine
         title: Fine-tuning
         type: heading
-        level: 2
+        level: 1
         collapsed: true
     -
         id: na-glow
@@ -1018,7 +1030,6 @@ body.na-no-glow:is(.theme-dark, .theme-light) {
   --na-code-fg: #c8d3f5;
   --na-code-comment: #636da6;
   --na-code-keyword: #fca7ea;   /* const, class, return, await */
-  --na-code-control: #c099ff;   /* def, function, if, for */
   --na-code-import: #86e1fc;    /* import, export, decorators */
   --na-code-function: #82aaff;
   --na-code-type: #65bcff;      /* class names, built-ins */
@@ -1037,7 +1048,6 @@ body.na-no-glow:is(.theme-dark, .theme-light) {
   --na-code-fg: #3760bf;
   --na-code-comment: #848cb5;
   --na-code-keyword: #7847bd;
-  --na-code-control: #9854f1;
   --na-code-import: #007197;
   --na-code-function: #2e7de9;
   --na-code-type: #188092;
@@ -1481,29 +1491,37 @@ body.is-translucent:not(.is-fullscreen):is(.theme-dark, .theme-light).na-retro :
 :is(.theme-dark, .theme-light) :is(.tag[href="#done" i], .cm-hashtag.cm-tag-done, .multi-select-pill.colored-tag-done) { --na-tc: var(--na-green); }
 
 /* The Colored Tags plugin paints every tag with very specific
-   selectors. For the severity and status tags, the theme wins. */
-:is(.theme-dark, .theme-light) :is(
+   selectors (up to five classes). For the severity and status tags, the
+   theme wins: naming the mode class four times makes this rule more
+   specific than the plugin's. */
+:is(.theme-dark, .theme-light):is(.theme-dark, .theme-light):is(.theme-dark, .theme-light):is(.theme-dark, .theme-light) :is(
   .tag:is([href="#critical" i], [href="#high" i], [href="#medium" i], [href="#low" i], [href="#info" i],
           [href="#todo" i], [href="#in-progress" i], [href="#blocked" i], [href="#risk" i], [href="#decision" i], [href="#done" i]),
   .cm-hashtag:is(.cm-tag-critical, .cm-tag-high, .cm-tag-medium, .cm-tag-low, .cm-tag-info,
                  .cm-tag-todo, .cm-tag-in-progress, .cm-tag-blocked, .cm-tag-risk, .cm-tag-decision, .cm-tag-done),
   .multi-select-pill:is(.colored-tag-critical, .colored-tag-high, .colored-tag-medium, .colored-tag-low, .colored-tag-info, .colored-tag-todo, .colored-tag-in-progress, .colored-tag-blocked, .colored-tag-risk, .colored-tag-decision, .colored-tag-done)
 ) {
-  color: var(--tag-color) !important;
-  background-color: var(--tag-background) !important;
-  background-image: none !important;
+  color: var(--tag-color);
+  background-color: var(--tag-background);
+  background-image: none;
 }
 
 
 /* ---------- 9. Graph view ---------- */
 
 :is(.theme-dark, .theme-light) {
-  --graph-line: color-mix(in srgb, var(--na-muted) 35%, transparent);
-  --graph-node: var(--na-muted);
-  --graph-node-focused: var(--na-accent);
-  --graph-node-tag: var(--na-green);
-  --graph-node-attachment: var(--na-blue);
-  --graph-node-unresolved: var(--na-faint);
+  --na-graph-line: var(--na-muted);
+  --na-graph-node: var(--na-muted);
+  --na-graph-focused: var(--na-accent);
+  --na-graph-tag: var(--na-green);
+  --na-graph-attachment: var(--na-blue);
+  --na-graph-unresolved: var(--na-faint);
+  --graph-line: color-mix(in srgb, var(--na-graph-line) 35%, transparent);
+  --graph-node: var(--na-graph-node);
+  --graph-node-focused: var(--na-graph-focused);
+  --graph-node-tag: var(--na-graph-tag);
+  --graph-node-attachment: var(--na-graph-attachment);
+  --graph-node-unresolved: var(--na-graph-unresolved);
   --graph-text: var(--na-text);
 }
 
@@ -1535,10 +1553,7 @@ body.is-translucent:not(.is-fullscreen):is(.theme-dark, .theme-light).na-retro :
   background-color: color-mix(in srgb, var(--na-task) 20%, transparent);
   border-color: var(--na-task);
 }
-:is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="/"], [data-task="!"], [data-task="?"], [data-task=">"], [data-task="-"]), li:is([data-task="/"], [data-task="!"], [data-task="?"], [data-task=">"], [data-task="-"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="/"], [data-task="!"], [data-task="?"], [data-task=">"], [data-task="-"]) input.task-list-item-checkbox)::after {
-  -webkit-mask-image: none;
-  mask-image: none;
-  background: none;
+:is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="/"], [data-task="!"], [data-task="?"], [data-task=">"], [data-task="-"]), li:is([data-task="/"], [data-task="!"], [data-task="?"], [data-task=">"], [data-task="-"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="/"], [data-task="!"], [data-task="?"], [data-task=">"], [data-task="-"]) input.task-list-item-checkbox)::before {
   color: var(--na-task);
   font-family: var(--font-monospace);
   font-weight: 700;
@@ -1549,17 +1564,23 @@ body.is-translucent:not(.is-fullscreen):is(.theme-dark, .theme-light).na-retro :
   justify-content: center;
   position: absolute;
   inset: 0;
+  width: var(--checkbox-size);
+  height: var(--checkbox-size);
+}
+/* Obsidian's own check mark is not used for these. */
+:is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="/"], [data-task="!"], [data-task="?"], [data-task=">"], [data-task="-"]), li:is([data-task="/"], [data-task="!"], [data-task="?"], [data-task=">"], [data-task="-"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="/"], [data-task="!"], [data-task="?"], [data-task=">"], [data-task="-"]) input.task-list-item-checkbox)::after {
+  content: none;
 }
 :is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="/"]), li:is([data-task="/"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="/"]) input.task-list-item-checkbox) { --na-task: var(--na-blue); }
-:is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="/"]), li:is([data-task="/"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="/"]) input.task-list-item-checkbox)::after { content: "/"; }
+:is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="/"]), li:is([data-task="/"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="/"]) input.task-list-item-checkbox)::before { content: "/"; }
 :is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="!"]), li:is([data-task="!"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="!"]) input.task-list-item-checkbox) { --na-task: var(--na-red); }
-:is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="!"]), li:is([data-task="!"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="!"]) input.task-list-item-checkbox)::after { content: "!"; }
+:is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="!"]), li:is([data-task="!"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="!"]) input.task-list-item-checkbox)::before { content: "!"; }
 :is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="?"]), li:is([data-task="?"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="?"]) input.task-list-item-checkbox) { --na-task: var(--na-gold); }
-:is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="?"]), li:is([data-task="?"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="?"]) input.task-list-item-checkbox)::after { content: "?"; }
+:is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="?"]), li:is([data-task="?"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="?"]) input.task-list-item-checkbox)::before { content: "?"; }
 :is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task=">"]), li:is([data-task=">"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task=">"]) input.task-list-item-checkbox) { --na-task: var(--na-cyan); }
-:is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task=">"]), li:is([data-task=">"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task=">"]) input.task-list-item-checkbox)::after { content: ">"; }
+:is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task=">"]), li:is([data-task=">"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task=">"]) input.task-list-item-checkbox)::before { content: ">"; }
 :is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="-"]), li:is([data-task="-"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="-"]) input.task-list-item-checkbox) { --na-task: var(--na-faint); }
-:is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="-"]), li:is([data-task="-"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="-"]) input.task-list-item-checkbox)::after { content: "-"; }
+:is(.theme-dark, .theme-light) :is(input.task-list-item-checkbox:is([data-task="-"]), li:is([data-task="-"]) > input.task-list-item-checkbox, .HyperMD-task-line:is([data-task="-"]) input.task-list-item-checkbox)::before { content: "-"; }
 
 /* ---------- 11. Severity markers ----------
    A small shape before each severity tag, so the level reads
